@@ -10,7 +10,7 @@ I turn raw data into answers people can act on: collecting it from APIs and the 
 | Programming & analysis | Python, pandas, NumPy |
 | Databases | SQL (joins, CTEs, window functions, temp tables), SQLite |
 | Data collection | REST APIs (`requests`, JSON), web scraping (BeautifulSoup) |
-| Visualization | Plotly, interactive HTML dashboards |
+| Visualization | Tableau, Plotly, interactive HTML dashboards |
 | Workflow | Jupyter, Google Colab, Git & GitHub, GitHub Pages |
 
 ## 📊 Featured projects
@@ -18,6 +18,7 @@ I turn raw data into answers people can act on: collecting it from APIs and the 
 A SQLite database of official Bank of Canada data: 35 rate series and 33,000+ observations from 1967 to 2026.
 - Designed the schema and views (`LAG` to find every policy move, a running `SUM` to group them into rate cycles)
 - Six analysis queries with CTEs, window functions, pivots and a temporary table
+- Interactive [Tableau Public dashboard](https://public.tableau.com/app/profile/samaneh.kohandani/viz/CanadaBankRatePass-Through/DoCanadasbigbankspassBankofCanadaratechangesontoborrowersandsavers) of the results
 - Found that posted savings rates stayed at 0.01% through the 2022–23 hikes while prime rose 4.75 points, and that the banks have kept prime 0.20 points further above the policy rate since 2015
 
 ### [How do Canada's Big Six banks react to Bank of Canada rate decisions?](https://github.com/Samanekohandani/canadian-banks-interest-rates) · Python
